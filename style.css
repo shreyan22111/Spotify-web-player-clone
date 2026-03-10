@@ -1,0 +1,414 @@
+ body
+ {
+    font-family: "Montserrat", sans-serif;
+    background-color: black;
+    margin: 0;
+    color: white;
+    overflow: hidden;
+
+}
+.main
+{
+    display: flex;
+    height: 100vh;
+    padding: 0.5rem;;
+}
+.sidebar
+{
+    
+    width: 340px;
+    border-radius: 1rem;/*1rem 16px*/
+    margin-right: 0.5rem;
+    
+
+}
+.maincontent
+{
+    background-color:#121212 ;
+    /* flex: 1;  it gives the main content area the ability to grow and fill the available space */
+    flex: 1;
+    border-radius: 16px;
+    overflow:auto;
+    padding: 0 1rem;
+}
+.musicplayer
+{
+    background-color:black;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    height: 72px;
+} 
+a
+{
+    text-decoration: none;
+    color: white;
+}
+.nav {
+    display :flex;
+    border-radius: 1rem;
+    background-color: #121212;
+    flex-direction: column;
+    justify-content: center;
+    height: 100px;
+    padding: 0.5rem 0.75rem;
+}
+
+.navoption a
+{   
+    padding: 0.75rem 0.5rem;
+    margin-left: 0.25rem;
+    font-size: 1rem;
+
+}
+.navoption  i
+{
+font-size: 1.25rem;
+
+}
+
+.navoption
+{
+    padding: 0.5rem 0.75rem;
+    line-height: 2.5rem;
+opacity: 0.7;
+}
+.navoption:hover
+{
+opacity: 1;
+}
+.options
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    }
+.library
+    {
+        background-color: #121212;
+        border-radius: 1rem;
+        height: 100%;
+        padding: 0.5rem 0.75rem;
+    line-height: 2.5rem;
+    margin-top: 0.75rem;
+
+
+
+    }
+.libra-option img
+{
+    height:1.5rem;
+    width: 1.5rem;
+}
+
+.icon i
+{
+    font-size: 1.25rem;
+    margin-right: 0.5rem;
+    opacity: 0.7;
+}
+.icon i:hover
+{
+    opacity: 1;
+}
+
+.libra-option
+{
+    opacity: 0.7;
+}
+.libra-option:hover
+{
+    opacity: 1;
+}
+
+.box 
+{
+    height: 9rem;
+    background-color: #232323;
+    border-radius: 1rem;
+    margin:0.5rem 0 1.75rem 0  ;
+    padding: 1rem 1.25rem;
+}
+.p1
+{
+font-size: 1rem;
+font-weight: 500;
+
+}
+.p2
+{
+
+    font-size: 0.75rem;
+    opacity: 0.9;
+}
+
+.badge
+{
+    background-color: white;
+    border-radius: 1.25rem;
+    color: black;
+    font-size: 1rem;
+    font-weight: 600;
+    padding: 0.25rem 1rem;
+    height: 2.5rem;
+    margin-top: 0.5rem;
+    width: fit-content;
+
+}
+
+.sticky-nav
+{
+    position: sticky;
+    top: 0;
+    background-color: #121212;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 0rem;
+    z-index: 10;
+}
+.Sticky-left
+{
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-left: 0.75rem;
+    opacity: 1;
+}
+.Sticky-left img
+{
+    height: 1.5rem;
+    width: 1.5rem;
+    opacity: 0.7;
+}
+.Sticky-left img:hover
+{
+    opacity: 1;
+}
+.Sticky-right
+{
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-right: 1rem;
+}
+
+.Installbutton
+{
+    background-color: black;
+    color: white;
+    border: none;
+    margin-top: 0.5rem;
+
+
+}
+.Sticky-right i
+{   margin-top: 0.5rem;
+    font-size: 1.25rem;
+    opacity: 0.7;
+}
+.Sticky-right i:hover
+{
+    opacity: 1;
+}
+
+@media (max-width: 1000px)
+{
+    .hide
+    {
+        display: none;
+    }
+}
+.cards-container
+{
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    
+}
+.card 
+{ background-color: #232323;
+    width: 12rem;
+    padding: 1rem;
+    height: 18rem;
+    border-radius: 0.5rem;
+    margin-left: 1.5rem;
+    margin-top: 1rem;
+
+
+}
+.card img
+{
+    width: 100%;
+    height: 12rem;
+    border-radius: 0.5rem;
+}
+.Card-title
+{
+    font-size: 1rem;
+    font-weight: 700;
+    margin-top: 0.75rem;
+}
+.Card-description
+{
+    font-size: 0.85rem;
+    opacity: 0.9;
+}
+.heading
+{
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-left: 1.5rem;
+    margin-top: 1.5rem;
+}
+.footer
+{   margin-top: 2rem;
+    height:250px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+
+.line 
+{
+    border-top: 1px solid white;
+    opacity: 0.6;
+    height:30%;
+    width: 90%;
+}
+ 
+.musicplayer
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.center
+{
+    width: 50%;
+    display: grid;
+    
+}
+.player-left
+{
+    display: flex;
+    width: 25%;
+
+}
+    
+
+
+.player-right
+{
+    display: flex;
+    width: 25%;
+    justify-content: center;
+    gap: 0.25rem;
+    
+    
+}
+.player-center
+{
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    align-items: center;
+}
+.down
+{   margin-top: 0.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.progress-bar
+{
+width: 65%;
+height: 0.25rem;
+appearance: none;
+border-radius: 0.25rem;
+}
+
+    
+.player-center img
+{
+    height: 1.5rem;
+    width: 1.5rem;
+    opacity: 0.7;
+}
+.player-center img:hover
+{
+    opacity: 1;
+}
+.center
+{   margin-top: 0.5rem;
+
+   
+    padding: 0.5rem 1rem;
+}
+
+.progress-bar::-webkit-slider-runnable-track
+{
+    background-color: white;
+    border-radius: 0.25rem;
+    height: 0.25rem;
+}
+.progress-bar::-webkit-slider-thumb
+{
+    appearance: none;
+    width: 0.75rem;
+    height: 0.75rem;
+    background-color: #1bd760;
+    border-radius: 50%;
+    margin-top: -0.25rem;
+}
+.player-right i
+{
+    
+    opacity: 0.9;
+}
+.player-right i:hover
+{
+    opacity: 1;
+}
+.player-left img
+{
+    height: 3.5rem;
+    width: 3.5rem;
+    border-radius: 0.25rem;
+    padding: 0.5rem;
+    background-color: #232323;
+    margin-top: 1rem;
+}
+.progress-bar1
+{
+   width: 30%;
+height: 0.25rem;
+appearance: none;
+border-radius: 0.25rem;
+}
+.progress-bar1::-webkit-slider-runnable-track
+{
+   background-color: white;
+    border-radius: 0.25rem;
+    height: 0.25rem;
+}
+.progress-bar1::-webkit-slider-thumb
+{
+     appearance: none;
+    width: 0.75rem;
+    height: 0.75rem;
+    background-color: #1bd760;
+    border-radius: 50%;
+    margin-top: -0.25rem;
+}
+.song-info
+{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 0.25rem;
+    margin-top: 0.5rem;
+    margin-left: 0.75rem;
+}
